@@ -1,0 +1,8 @@
+{
+  "name": "Remix Inducción SENA · Identidad y Reglamento",
+  "description": "Plataforma interactiva para que aprendices SENA apropien el Reglamento del Aprendiz y la Identidad SENA, con evaluación diagnóstica por fichas y sensibilización en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

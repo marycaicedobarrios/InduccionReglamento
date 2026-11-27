@@ -1,0 +1,483 @@
+{
+  "cohorts": [
+    {
+      "id": "ficha-2904512",
+      "code": "2904512",
+      "program": "Tecnólogo en Análisis y Desarrollo de Software",
+      "center": "Centro de Servicios y Gestión Empresarial",
+      "instructorName": "Equipo de Inducción SENA",
+      "createdAt": "2026-11-21T13:09:56.536Z",
+      "schedule": "Diurna",
+      "status": "Activa"
+    },
+    {
+      "id": "ficha-2876104",
+      "code": "2876104",
+      "program": "Tecnólogo en Gestión Administrativa",
+      "center": "Centro de Comercio y Servicios",
+      "instructorName": "Equipo de Inducción SENA",
+      "createdAt": "2026-11-23T13:09:56.537Z",
+      "schedule": "Diurna",
+      "status": "Activa"
+    }
+  ],
+  "apprentices": [
+    {
+      "id": "apr-mig-eval-seed-1",
+      "cohortId": "ficha-2904512",
+      "fullName": "Valeria Restrepo Gómez",
+      "documentNumber": "4821",
+      "documentMasked": "4821",
+      "email": "sin-registro@soy.sena.edu.co",
+      "createdAt": "2026-11-22T13:09:56.538Z",
+      "updatedAt": "2026-11-22T13:09:56.538Z"
+    },
+    {
+      "id": "apr-mig-eval-seed-2",
+      "cohortId": "ficha-2904512",
+      "fullName": "Mateo Quintero Salazar",
+      "documentNumber": "9104",
+      "documentMasked": "9104",
+      "email": "sin-registro@soy.sena.edu.co",
+      "createdAt": "2026-11-22T13:09:56.538Z",
+      "updatedAt": "2026-11-22T13:09:56.538Z"
+    },
+    {
+      "id": "apr-mig-eval-seed-3",
+      "cohortId": "ficha-2904512",
+      "fullName": "Sofía Martínez Cárdenas",
+      "documentNumber": "3376",
+      "documentMasked": "3376",
+      "email": "sin-registro@soy.sena.edu.co",
+      "createdAt": "2026-11-23T13:09:56.538Z",
+      "updatedAt": "2026-11-23T13:09:56.538Z"
+    },
+    {
+      "id": "apr-mig-eval-seed-4",
+      "cohortId": "ficha-2904512",
+      "fullName": "Juan Pablo Díaz Mejía",
+      "documentNumber": "7652",
+      "documentMasked": "7652",
+      "email": "sin-registro@soy.sena.edu.co",
+      "createdAt": "2026-11-23T13:09:56.538Z",
+      "updatedAt": "2026-11-23T13:09:56.538Z"
+    },
+    {
+      "id": "apr-mig-eval-seed-5",
+      "cohortId": "ficha-2876104",
+      "fullName": "Camila Andrea Torres",
+      "documentNumber": "5519",
+      "documentMasked": "5519",
+      "email": "sin-registro@soy.sena.edu.co",
+      "createdAt": "2026-11-24T13:09:56.538Z",
+      "updatedAt": "2026-11-24T13:09:56.538Z"
+    },
+    {
+      "id": "apr-mig-eval-seed-6",
+      "cohortId": "ficha-2876104",
+      "fullName": "Andrés Felipe Morales",
+      "documentNumber": "1189",
+      "documentMasked": "1189",
+      "email": "sin-registro@soy.sena.edu.co",
+      "createdAt": "2026-11-24T13:09:56.538Z",
+      "updatedAt": "2026-11-24T13:09:56.538Z"
+    }
+  ],
+  "evaluations": [
+    {
+      "id": "eval-seed-1",
+      "cohortId": "ficha-2904512",
+      "apprenticeName": "Valeria Restrepo Gómez",
+      "documentLast4": "4821",
+      "score": 11,
+      "maxScore": 12,
+      "percentage": 92,
+      "durationSeconds": 285,
+      "answers": {
+        "q1": "b",
+        "q2": "a",
+        "q3": "b",
+        "q4": "a",
+        "q5": "b",
+        "q6": "b",
+        "q7": "b",
+        "q8": "a",
+        "q9": "c",
+        "q10": "b",
+        "q11": "b",
+        "q12": "a"
+      },
+      "axisBreakdown": {
+        "identidad": {
+          "axisId": "identidad",
+          "correct": 3,
+          "total": 3,
+          "percentage": 100
+        },
+        "derechos_deberes": {
+          "axisId": "derechos_deberes",
+          "correct": 3,
+          "total": 3,
+          "percentage": 100
+        },
+        "faltas_debido_proceso": {
+          "axisId": "faltas_debido_proceso",
+          "correct": 2,
+          "total": 3,
+          "percentage": 67
+        },
+        "etapa_tramites": {
+          "axisId": "etapa_tramites",
+          "correct": 3,
+          "total": 3,
+          "percentage": 100
+        }
+      },
+      "createdAt": "2026-11-22T13:09:56.538Z",
+      "apprenticeId": "apr-mig-eval-seed-1",
+      "documentMasked": "4821",
+      "documentNumber": "4821",
+      "attemptNumber": 1,
+      "gamificationPoints": 1750,
+      "maxStreak": 6,
+      "levelTitle": "Embajador SENA",
+      "earnedBadges": [
+        "identidad-viva",
+        "guardian-deberes",
+        "ruta-productiva",
+        "racha-imparable"
+      ]
+    },
+    {
+      "id": "eval-seed-2",
+      "cohortId": "ficha-2904512",
+      "apprenticeName": "Mateo Quintero Salazar",
+      "documentLast4": "9104",
+      "score": 7,
+      "maxScore": 12,
+      "percentage": 58,
+      "durationSeconds": 340,
+      "answers": {
+        "q1": "b",
+        "q2": "a",
+        "q3": "a",
+        "q4": "a",
+        "q5": "a",
+        "q6": "b",
+        "q7": "b",
+        "q8": "b",
+        "q9": "c",
+        "q10": "a",
+        "q11": "b",
+        "q12": "a"
+      },
+      "axisBreakdown": {
+        "identidad": {
+          "axisId": "identidad",
+          "correct": 2,
+          "total": 3,
+          "percentage": 67
+        },
+        "derechos_deberes": {
+          "axisId": "derechos_deberes",
+          "correct": 2,
+          "total": 3,
+          "percentage": 67
+        },
+        "faltas_debido_proceso": {
+          "axisId": "faltas_debido_proceso",
+          "correct": 1,
+          "total": 3,
+          "percentage": 33
+        },
+        "etapa_tramites": {
+          "axisId": "etapa_tramites",
+          "correct": 2,
+          "total": 3,
+          "percentage": 67
+        }
+      },
+      "createdAt": "2026-11-22T13:09:56.538Z",
+      "apprenticeId": "apr-mig-eval-seed-2",
+      "documentMasked": "9104",
+      "documentNumber": "9104",
+      "attemptNumber": 1,
+      "gamificationPoints": 750,
+      "maxStreak": 2,
+      "levelTitle": "Aprendiz Consciente",
+      "earnedBadges": []
+    },
+    {
+      "id": "eval-seed-3",
+      "cohortId": "ficha-2904512",
+      "apprenticeName": "Sofía Martínez Cárdenas",
+      "documentLast4": "3376",
+      "score": 12,
+      "maxScore": 12,
+      "percentage": 100,
+      "durationSeconds": 245,
+      "answers": {
+        "q1": "b",
+        "q2": "a",
+        "q3": "b",
+        "q4": "a",
+        "q5": "b",
+        "q6": "b",
+        "q7": "c",
+        "q8": "a",
+        "q9": "c",
+        "q10": "b",
+        "q11": "b",
+        "q12": "a"
+      },
+      "axisBreakdown": {
+        "identidad": {
+          "axisId": "identidad",
+          "correct": 3,
+          "total": 3,
+          "percentage": 100
+        },
+        "derechos_deberes": {
+          "axisId": "derechos_deberes",
+          "correct": 3,
+          "total": 3,
+          "percentage": 100
+        },
+        "faltas_debido_proceso": {
+          "axisId": "faltas_debido_proceso",
+          "correct": 3,
+          "total": 3,
+          "percentage": 100
+        },
+        "etapa_tramites": {
+          "axisId": "etapa_tramites",
+          "correct": 3,
+          "total": 3,
+          "percentage": 100
+        }
+      },
+      "createdAt": "2026-11-23T13:09:56.538Z",
+      "apprenticeId": "apr-mig-eval-seed-3",
+      "documentMasked": "3376",
+      "documentNumber": "3376",
+      "attemptNumber": 1,
+      "gamificationPoints": 2200,
+      "maxStreak": 12,
+      "levelTitle": "Embajador SENA",
+      "earnedBadges": [
+        "identidad-viva",
+        "guardian-deberes",
+        "debido-proceso",
+        "ruta-productiva",
+        "racha-imparable",
+        "excelencia-sena"
+      ]
+    },
+    {
+      "id": "eval-seed-4",
+      "cohortId": "ficha-2904512",
+      "apprenticeName": "Juan Pablo Díaz Mejía",
+      "documentLast4": "7652",
+      "score": 7,
+      "maxScore": 12,
+      "percentage": 58,
+      "durationSeconds": 410,
+      "answers": {
+        "q1": "a",
+        "q2": "a",
+        "q3": "b",
+        "q4": "a",
+        "q5": "d",
+        "q6": "b",
+        "q7": "d",
+        "q8": "a",
+        "q9": "c",
+        "q10": "b",
+        "q11": "a",
+        "q12": "b"
+      },
+      "axisBreakdown": {
+        "identidad": {
+          "axisId": "identidad",
+          "correct": 2,
+          "total": 3,
+          "percentage": 67
+        },
+        "derechos_deberes": {
+          "axisId": "derechos_deberes",
+          "correct": 2,
+          "total": 3,
+          "percentage": 67
+        },
+        "faltas_debido_proceso": {
+          "axisId": "faltas_debido_proceso",
+          "correct": 2,
+          "total": 3,
+          "percentage": 67
+        },
+        "etapa_tramites": {
+          "axisId": "etapa_tramites",
+          "correct": 1,
+          "total": 3,
+          "percentage": 33
+        }
+      },
+      "createdAt": "2026-11-23T13:09:56.538Z",
+      "apprenticeId": "apr-mig-eval-seed-4",
+      "documentMasked": "7652",
+      "documentNumber": "7652",
+      "attemptNumber": 1,
+      "gamificationPoints": 850,
+      "maxStreak": 3,
+      "levelTitle": "Aprendiz Consciente",
+      "earnedBadges": []
+    },
+    {
+      "id": "eval-seed-5",
+      "cohortId": "ficha-2876104",
+      "apprenticeName": "Camila Andrea Torres",
+      "documentLast4": "5519",
+      "score": 12,
+      "maxScore": 12,
+      "percentage": 100,
+      "durationSeconds": 295,
+      "answers": {
+        "q1": "b",
+        "q2": "a",
+        "q3": "b",
+        "q4": "a",
+        "q5": "b",
+        "q6": "b",
+        "q7": "c",
+        "q8": "a",
+        "q9": "c",
+        "q10": "b",
+        "q11": "b",
+        "q12": "a"
+      },
+      "axisBreakdown": {
+        "identidad": {
+          "axisId": "identidad",
+          "correct": 3,
+          "total": 3,
+          "percentage": 100
+        },
+        "derechos_deberes": {
+          "axisId": "derechos_deberes",
+          "correct": 3,
+          "total": 3,
+          "percentage": 100
+        },
+        "faltas_debido_proceso": {
+          "axisId": "faltas_debido_proceso",
+          "correct": 3,
+          "total": 3,
+          "percentage": 100
+        },
+        "etapa_tramites": {
+          "axisId": "etapa_tramites",
+          "correct": 3,
+          "total": 3,
+          "percentage": 100
+        }
+      },
+      "createdAt": "2026-11-24T13:09:56.538Z",
+      "apprenticeId": "apr-mig-eval-seed-5",
+      "documentMasked": "5519",
+      "documentNumber": "5519",
+      "attemptNumber": 1,
+      "gamificationPoints": 2200,
+      "maxStreak": 12,
+      "levelTitle": "Embajador SENA",
+      "earnedBadges": [
+        "identidad-viva",
+        "guardian-deberes",
+        "debido-proceso",
+        "ruta-productiva",
+        "racha-imparable",
+        "excelencia-sena"
+      ]
+    },
+    {
+      "id": "eval-seed-6",
+      "cohortId": "ficha-2876104",
+      "apprenticeName": "Andrés Felipe Morales",
+      "documentLast4": "1189",
+      "score": 9,
+      "maxScore": 12,
+      "percentage": 75,
+      "durationSeconds": 375,
+      "answers": {
+        "q1": "b",
+        "q2": "c",
+        "q3": "b",
+        "q4": "a",
+        "q5": "b",
+        "q6": "b",
+        "q7": "b",
+        "q8": "a",
+        "q9": "c",
+        "q10": "a",
+        "q11": "b",
+        "q12": "a"
+      },
+      "axisBreakdown": {
+        "identidad": {
+          "axisId": "identidad",
+          "correct": 2,
+          "total": 3,
+          "percentage": 67
+        },
+        "derechos_deberes": {
+          "axisId": "derechos_deberes",
+          "correct": 3,
+          "total": 3,
+          "percentage": 100
+        },
+        "faltas_debido_proceso": {
+          "axisId": "faltas_debido_proceso",
+          "correct": 2,
+          "total": 3,
+          "percentage": 67
+        },
+        "etapa_tramites": {
+          "axisId": "etapa_tramites",
+          "correct": 2,
+          "total": 3,
+          "percentage": 67
+        }
+      },
+      "createdAt": "2026-11-24T13:09:56.538Z",
+      "apprenticeId": "apr-mig-eval-seed-6",
+      "documentMasked": "1189",
+      "documentNumber": "1189",
+      "attemptNumber": 1,
+      "gamificationPoints": 1100,
+      "maxStreak": 4,
+      "levelTitle": "Aprendiz Íntegro",
+      "earnedBadges": [
+        "guardian-deberes"
+      ]
+    }
+  ],
+  "mediaSettings": {
+    "anthem": {
+      "key": "anthem",
+      "title": "Himno del SENA (Subtitulado y Lengua de Señas)",
+      "description": "Video oficial del Himno del SENA para entonar en jornadas de inducción y reforzar el sentido de pertenencia institucional.",
+      "youtubeUrl": "https://www.youtube.com/watch?v=KD5wULG4PcY",
+      "videoId": "KD5wULG4PcY",
+      "updatedAt": "2026-11-25T15:39:05.574Z"
+    },
+    "institutional": {
+      "key": "institutional",
+      "title": "Presentación Institucional SENA",
+      "description": "Configura aquí el enlace de YouTube del video de presentación institucional o bienvenida de tu centro de formación.",
+      "youtubeUrl": "",
+      "videoId": "",
+      "updatedAt": "2026-11-25T15:39:05.574Z"
+    }
+  },
+  "instructorUsername": "SENA",
+  "instructorPasscodeHash": "b8dbe03b26f5556b28ab1879b2f2a3d8:2ed4834f5c5f67133b48f23a70740dbb7535c1cc9621d321c30ec5bcbba3db127b939428ae39039eebe736bdbce12f19c01826205465baadf26f4d1492af0abb"
+}
